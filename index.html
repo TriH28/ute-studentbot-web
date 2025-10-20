@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UTE StudentBot</title>
+    <style>
+      body {
+        background: #eef4ff;
+        font-family: "Segoe UI", sans-serif;
+      }
+      h1 {
+        text-align: center;
+        color: #003c8f;
+      }
+      p {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎓 Trợ lý ảo UTE StudentBot</h1>
+    <p>Hỏi mình về lịch học, học phí, đăng ký môn học nhé!</p>
+
+    <!-- Chatbox nổi chính thức -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+      chat-title="UTE_Advisor_Bot"
+      agent-id="611869a6-57a2-4e87-b84f-caa16bbd49d1"
+      language-code="vi"
+    ></df-messenger>
+  </body>
+</html>
